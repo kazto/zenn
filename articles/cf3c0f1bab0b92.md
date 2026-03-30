@@ -3,7 +3,7 @@ title: "AI-DLCを実践してみた所感"
 emoji: "🍣"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["ClaudeCode", "AIDLC", "AI駆動開発", "AIエージェント"]
-published: false
+published: true
 ---
 # AI-DLC とは
 
